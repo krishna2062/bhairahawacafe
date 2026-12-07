@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.vercel/
+.gmp_cache/
+.aistudio/
+drizzle/
+uploads/*
+!uploads/.gitkeep
+.DS_Store
+*.log
+.env*
+!.env.example

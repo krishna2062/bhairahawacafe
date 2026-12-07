@@ -1,0 +1,6 @@
+{
+  "name": "Bhairahawa Cafe & Thakali Restaurant",
+  "description": "Authentic Nepali Thakali cuisine, modern cafe & specialty coffee, handcrafted momos, and warm hospitality at Buddha Chowk, Bhairahawa, Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
